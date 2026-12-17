@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T13:06:44Z",
-  "models_sha256": "1e74725479bb084a4160496a35a760746ca2c9433e4a585a4da94f9388c269d3",
+  "generated_at": "2026-12-17T13:06:27Z",
+  "models_sha256": "c1670a7320a0abbad1ea487caa337e82c12787f7072aa2044c21f0fdd0c277bc",
   "models": [
     {
       "name": "anthropic.claude-3-5-haiku-20241022-v1:0",
@@ -13643,6 +13643,65 @@
       ]
     },
     {
+      "name": "gemini/gemini-live-1",
+      "name_pattern": "gemini-live-1",
+      "source": "litellm",
+      "token_prices": [
+        {
+          "base_rate": 7.5e-7,
+          "is_prompt": true,
+          "token_type": "input"
+        },
+        {
+          "base_rate": 4.5e-6,
+          "is_prompt": false,
+          "token_type": "output"
+        },
+        {
+          "base_rate": 3.75e-8,
+          "is_prompt": true,
+          "token_type": "cache_read"
+        },
+        {
+          "base_rate": 3e-6,
+          "is_prompt": true,
+          "token_type": "audio"
+        },
+        {
+          "base_rate": 0.000012,
+          "is_prompt": false,
+          "token_type": "audio"
+        },
+        {
+          "base_rate": 1e-6,
+          "is_prompt": true,
+          "token_type": "image"
+        }
+      ]
+    },
+    {
+      "name": "gemini/gemini-live-duplex-1",
+      "name_pattern": "gemini-live-duplex-1",
+      "source": "litellm",
+      "token_prices": [
+        {
+          "base_rate": 1.5e-6,
+          "is_prompt": true,
+          "token_type": "input"
+        },
+        {
+          "base_rate": 7.5e-6,
+          "is_prompt": false,
+          "token_type": "output"
+        },
+        {
+          "base_rate": 7.5e-8,
+          "is_prompt": true,
+          "token_type": "cache_read"
+        }
+      ]
+    },
+    {
       "name": "gemini/gemini-omni-1.1-flash",
       "name_pattern": "gemini-omni-1\\.1-flash",
       "source": "litellm",
@@ -14045,17 +14104,17 @@
       "provider": "meta",
       "token_prices": [
         {
-          "base_rate": 0.0,
+          "base_rate": 7e-8,
           "is_prompt": true,
           "token_type": "input"
         },
         {
-          "base_rate": 0.0,
+          "base_rate": 3.5e-7,
           "is_prompt": false,
           "token_type": "output"
         },
         {
-          "base_rate": 0.0,
+          "base_rate": 2e-9,
           "is_prompt": true,
           "token_type": "cache_read"
         }
@@ -16824,6 +16883,52 @@
       ]
     },
     {
+      "name": "together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "name_pattern": "deepseek-ai/DeepSeek-V4\\.1-Flash-1214",
+      "source": "litellm",
+      "provider": "together",
+      "token_prices": [
+        {
+          "base_rate": 2.4e-7,
+          "is_prompt": true,
+          "token_type": "input"
+        },
+        {
+          "base_rate": 9.6e-7,
+          "is_prompt": false,
+          "token_type": "output"
+        },
+        {
+          "base_rate": 4.8e-9,
+          "is_prompt": true,
+          "token_type": "cache_read"
+        }
+      ]
+    },
+    {
+      "name": "together_ai/deepseek-ai/DeepSeek-V4.1-Flash-1214-spot",
+      "name_pattern": "deepseek-ai/DeepSeek-V4\\.1-Flash-1214-spot",
+      "source": "litellm",
+      "provider": "together",
+      "token_prices": [
+        {
+          "base_rate": 6e-8,
+          "is_prompt": true,
+          "token_type": "input"
+        },
+        {
+          "base_rate": 2.4e-7,
+          "is_prompt": false,
+          "token_type": "output"
+        },
+        {
+          "base_rate": 1.2e-9,
+          "is_prompt": true,
+          "token_type": "cache_read"
+        }
+      ]
+    },
+    {
       "name": "together_ai/elorian-labs/glimpse-1.0",
       "name_pattern": "elorian-labs/glimpse-1\\.0",
       "source": "litellm",
@@ -18428,6 +18533,25 @@
       ]
     },
     {
+      "name": "typesafe/jev-1.16.0",
+      "name_pattern": "jev-1\\.16\\.0",
+      "source": "litellm",
+      "provider": "typesafe",
+      "type": "DECISION",
+      "token_prices": [
+        {
+          "base_rate": 2.1e-8,
+          "is_prompt": true,
+          "token_type": "input"
+        },
+        {
+          "base_rate": 0.0,
+          "is_prompt": false,
+          "token_type": "output"
+        }
+      ]
+    },
+    {
       "name": "typesafe/jev-latest",
       "name_pattern": "jev-latest",
       "source": "litellm",
@@ -18454,7 +18578,7 @@
       "type": "DECISION",
       "token_prices": [
         {
-          "base_rate": 4.2e-8,
+          "base_rate": 2.1e-8,
           "is_prompt": true,
           "token_type": "input"
         },
