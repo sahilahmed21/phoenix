@@ -1,5 +1,17 @@
 # Changelog
 
+## [5.1.0](https://github.com/Arize-ai/phoenix/compare/arize-phoenix-client-v5.0.0...arize-phoenix-client-v5.1.0) (2026-12-17)
+
+
+### Features
+
+* **api:** expose opt-in project costs on existing REST routes ([#18441](https://github.com/Arize-ai/phoenix/issues/18441)) ([3074529](https://github.com/Arize-ai/phoenix/commit/3074529afcecb6234cd42c75bd0e4ff0b1cdbb9d))
+
+
+### Bug Fixes
+
+* **client:** insert mustache prompt variable values verbatim ([#17748](https://github.com/Arize-ai/phoenix/issues/17748)) ([c62c9b0](https://github.com/Arize-ai/phoenix/commit/c62c9b06ec5c7b3ed71e0e8bf96ac04fafc78852))
+
 ## [5.0.0](https://github.com/Arize-ai/phoenix/compare/arize-phoenix-client-v4.0.0...arize-phoenix-client-v5.0.0) (2026-12-11)
 
 
